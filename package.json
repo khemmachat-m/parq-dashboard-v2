@@ -1,0 +1,20 @@
+{
+  "name": "parq-dashboard-v2",
+  "version": "2.0.0",
+  "description": "PARQ Operations Dashboard v2 — JLL Smart City OB JOB152",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "papaparse": "^5.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
